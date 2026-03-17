@@ -1,0 +1,60 @@
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #f1dbed, #e5e5e5);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+h1 {
+  color: black;
+  margin-bottom: 20px;
+  font-size: 32px;
+}
+
+div {
+  background: #ffffff;
+  padding: 30px 40px;
+  border-radius: 12px;
+  width: 350px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+#category {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  font-size: 15px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+#jokeBtn {
+  background-color: #4facfe;
+  color: #ffffff;
+  border: none;
+  padding: 12px 20px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+  width: 100%;
+}
+
+#jokeBtn:hover {
+  background-color: #3284f0;
+}
+
+#jokeText {
+  margin-top: 20px;
+  font-size: 16px;
+  color: #444444;
+  line-height: 1.5;
+  min-height: 40px;
+}
